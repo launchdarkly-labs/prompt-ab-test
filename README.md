@@ -1,6 +1,6 @@
 # Signup button A/B test
 
-This is the companion repo for the LaunchDarkly tutorial [Prompt an A/B test with your coding agent](https://launchdarkly.com/docs/tutorials/prompt-ab-test). To follow along with your own agent, use the prompts in [PROMPTS.md](PROMPTS.md).
+This is the companion repo for the LaunchDarkly tutorial [Prompt an A/B test using Cursor and Launchdarkly](https://launchdarkly.com/docs/tutorials/prompt-ab-test). To follow along with your own agent, use the prompts in [PROMPTS.md](PROMPTS.md).
 
 A one-page Node.js app. You need Node.js 20 or newer.
 
