@@ -1,0 +1,12 @@
+{
+  "name": "signup-ab-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "simulate": "node --env-file=.env simulate.js"
+  },
+  "dependencies": {
+    "@launchdarkly/node-server-sdk": "^9.10.0"
+  }
+}
