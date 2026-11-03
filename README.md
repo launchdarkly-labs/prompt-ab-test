@@ -1,5 +1,7 @@
 # Signup button A/B test
 
+This is the companion repo for the LaunchDarkly tutorial [Prompt an A/B test with your coding agent](https://launchdarkly.com/docs/tutorials/prompt-ab-test). To follow along with your own agent, use the prompts in [PROMPTS.md](PROMPTS.md).
+
 A one-page Node.js app. You need Node.js 20 or newer.
 
 The button label comes from the LaunchDarkly string flag `cta-button-text`. Clicking it sends the custom event `cta-clicked`. If LaunchDarkly cannot be reached, or the flag is off, the button says **Start free trial**.
@@ -20,13 +22,21 @@ The button label comes from the LaunchDarkly string flag `cta-button-text`. Clic
 
 3. Open `.env` and replace `your-sdk-key-here` with the **server-side SDK key** for the **test** environment. In LaunchDarkly, open the project, then **Settings**, then **SDK keys**. Leave the key in `.env`. The app does not print it, and `.env` is not committed.
 
-4. Start the app:
+4. Install the experiment skill in this folder:
+
+   ```bash
+   npx skills add https://github.com/launchdarkly/ai-tooling --skill launchdarkly-experiment-setup
+   ```
+
+   That adds the skill to a `.agents/skills/` folder, which is kept out of Git. Start a new chat in your agent afterward so it picks up the skill.
+
+5. Start the app:
 
    ```bash
    npm start
    ```
 
-5. Open [http://localhost:3000](http://localhost:3000).
+6. Open [http://localhost:3000](http://localhost:3000).
 
 The main button signs up and sends `cta-clicked`. The **Demo only** box lists test users and the button text each one receives. Choose one to reload the page as that user. Switching users does not send a click.
 

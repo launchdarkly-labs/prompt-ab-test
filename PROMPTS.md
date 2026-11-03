@@ -69,3 +69,11 @@ Don't run it yet; I'll run it myself.
 Use the SDK key already in .env (don't print it), and don't change the flag,
 metric, or experiment in LaunchDarkly.
 ```
+
+After your agent builds the simulator, run it yourself in a second terminal, once the experiment is running:
+
+```bash
+npm run simulate
+```
+
+Results take a few minutes to appear in LaunchDarkly.
